@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #fffaf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(247, 216, 220, 0.48), transparent 25rem),
+    radial-gradient(circle at 88% 4%, rgba(234, 216, 184, 0.34), transparent 23rem),
+    #fffaf2;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+::selection {
+  background: #f7d8dc;
+  color: #2b2220;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+}
+
+.eyebrow {
+  @apply text-xs font-semibold uppercase tracking-[0.34em] text-rosegold;
+}
+
+.luxury-card {
+  @apply rounded-[1.75rem] border border-white/70 bg-white/75 shadow-luxe backdrop-blur transition duration-500;
+}
+
+.luxury-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 80px rgba(118, 74, 69, 0.22);
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r from-rosegold via-[#d6a38d] to-champagne px-7 py-4 text-sm font-semibold text-white shadow-glow transition duration-300 hover:-translate-y-1 hover:shadow-luxe;
+}
+
+.button-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-rosegold/30 bg-white/70 px-7 py-4 text-sm font-semibold text-rosegold shadow-sm backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-rosegold hover:bg-white;
+}
+
+.image-hover {
+  @apply transition duration-700 ease-out;
+}
+
+.group:hover .image-hover {
+  transform: scale(1.06);
+}
+
+.fade-up {
+  animation: fadeUp 0.9s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
